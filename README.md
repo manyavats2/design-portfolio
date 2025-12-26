@@ -1,0 +1,1 @@
+https://manyavatsportfolio.lovable.app/
